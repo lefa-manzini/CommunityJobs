@@ -39,4 +39,7 @@ app.UseAuthorization();
 
 app.MapControllers();
 
+// Seed initial database data
+await DbInitializer.SeedAsync(app.Services);
+
 app.Run();

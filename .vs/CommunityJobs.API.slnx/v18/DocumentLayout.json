@@ -3,20 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Migrations\\20261214112024_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CommunityJobs.API\\Migrations\\20261214112024_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Migrations\\20261214111342_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CommunityJobs.API\\Migrations\\20261214111342_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\models\\province.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\models\\province.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\communityjobs.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -30,64 +22,8 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "20261214112024_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Migrations\\20261214112024_InitialCreate.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\Migrations\\20261214112024_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Migrations\\20261214112024_InitialCreate.cs",
-              "RelativeToolTip": "CommunityJobs.API\\Migrations\\20261214112024_InitialCreate.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T11:20:24.202Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ApplicationDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Data\\ApplicationDbContext.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\Data\\ApplicationDbContext.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Data\\ApplicationDbContext.cs",
-              "RelativeToolTip": "CommunityJobs.API\\Data\\ApplicationDbContext.cs",
-              "ViewState": "AgIAABIAAAAAAAAAAAAqwCcAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T11:17:02.807Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "20261214111342_InitialCreate.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Migrations\\20261214111342_InitialCreate.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\Migrations\\20261214111342_InitialCreate.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Migrations\\20261214111342_InitialCreate.cs",
-              "RelativeToolTip": "CommunityJobs.API\\Migrations\\20261214111342_InitialCreate.cs",
-              "ViewState": "AgIAABgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T11:13:43.775Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%3"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Province.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Models\\Province.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\Models\\Province.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Models\\Province.cs",
-              "RelativeToolTip": "CommunityJobs.API\\Models\\Province.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T11:11:09.858Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
@@ -106,7 +42,35 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Program.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Program.cs",
+              "RelativeToolTip": "CommunityJobs.API\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:07:38.706Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "CommunityJobs.API\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwDoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T12:02:33.996Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "CommunityJobs.API",
               "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\CommunityJobs.API.csproj",
               "RelativeDocumentMoniker": "CommunityJobs.API\\CommunityJobs.API.csproj",
