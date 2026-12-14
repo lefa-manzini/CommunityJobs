@@ -178,3 +178,4 @@ C:\Users\Administrator\source\repos\CommunityJobs\CommunityJobs.API\CommunityJob
 C:\Users\Administrator\source\repos\CommunityJobs\CommunityJobs.API\CommunityJobs.API\obj\Debug\net10.0\CommunityJobs.API.genruntimeconfig.cache
 C:\Users\Administrator\source\repos\CommunityJobs\CommunityJobs.API\CommunityJobs.API\obj\Debug\net10.0\ref\CommunityJobs.API.dll
 C:\Users\Administrator\source\repos\CommunityJobs\CommunityJobs.API\CommunityJobs.API\obj\Debug\net10.0\compressed\3yp63azy60-{0}-28d4uasxy9-28d4uasxy9.gz
+C:\Users\Administrator\source\repos\CommunityJobs\CommunityJobs.API\CommunityJobs.API\obj\Debug\net10.0\CommunityJobs.API.sourcelink.json

@@ -2,7 +2,7 @@
 {
     public class Province
     {
-        int ProvinceId { get; set; }
+        public int ProvinceId { get; set; }
         public string ProvinceName { get; set; } = string.Empty;
 
         public ICollection<Town> Towns { get; set; } = new List<Town>();

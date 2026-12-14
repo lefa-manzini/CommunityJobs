@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "dgSpecHash": "m2QjUQbHOxQ=",
+  "dgSpecHash": "2i1EavQXphg=",
   "success": true,
   "projectFilePath": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\CommunityJobs.API.csproj",
   "expectedPackageFiles": [
@@ -56,15 +56,5 @@
     "C:\\Users\\Administrator\\.nuget\\packages\\system.security.cryptography.pkcs\\9.0.11\\system.security.cryptography.pkcs.9.0.11.nupkg.sha512",
     "C:\\Users\\Administrator\\.nuget\\packages\\system.security.cryptography.protecteddata\\9.0.11\\system.security.cryptography.protecteddata.9.0.11.nupkg.sha512"
   ],
-  "logs": [
-    {
-      "code": "NU1900",
-      "level": "Warning",
-      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
-      "projectPath": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\CommunityJobs.API.csproj",
-      "warningLevel": 1,
-      "filePath": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\CommunityJobs.API.csproj",
-      "targetGraphs": []
-    }
-  ]
+  "logs": []
 }

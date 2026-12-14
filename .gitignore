@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build outputs
+bin/
+obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# NuGet
+*.nupkg
+packages/
+
+# User-specific files
+*.userosscache
+*.sln.docstates
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets.json
+
+# Logs
+*.log

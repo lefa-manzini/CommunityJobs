@@ -20,17 +20,24 @@ namespace CommunityJobs.API.Data
         public DbSet<JobImage> JobImages { get; set; }
         public DbSet<SavedJob> SavedJobs { get; set; }
 
-        protected override void OnModelCreating(ModelBuilder builder) {
-
-            // Prevent users from saving the same job twice
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
             base.OnModelCreating(builder);
 
-            builder.Entity<SavedJob>().HasIndex(s => new { s.UserId, s.JobId }).IsUnique();
+            builder.Entity<SavedJob>()
+                .HasIndex(s => new { s.UserId, s.JobId })
+                .IsUnique();
 
-            // Configure decimal
+            builder.Entity<Job>()
+                .Property(j => j.PaymentAmount)
+                .HasPrecision(10, 2);
 
-            builder.Entity<Job>().Property(J => J.PaymentAmount).HasPrecision(10, 2);
+            builder.Entity<SavedJob>()
+                .HasOne(s => s.Job)
+                .WithMany(j => j.SavedJobs)
+                .HasForeignKey(s => s.JobId)
+                .OnDelete(DeleteBehavior.NoAction);
         }
-        
+
     }
 }
