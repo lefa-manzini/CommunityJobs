@@ -1,7 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\CommunityJobs.API",
+    "\\CommunityJobs.API\\Data"
   ],
-  "SelectedNode": "\\CommunityJobs.API",
   "PreviewInSolutionExplorer": false
 }
