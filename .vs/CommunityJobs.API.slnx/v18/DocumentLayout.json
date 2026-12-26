@@ -3,24 +3,35 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\dtos\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\dtos\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\dtos\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|c:\\users\\administrator\\source\\repos\\communityjobs\\communityjobs.api\\communityjobs.api\\communityjobs.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{140D0F46-CD45-EF59-74B8-408DE22E14D4}|CommunityJobs.API\\CommunityJobs.API.csproj|solutionrelative:communityjobs.api\\communityjobs.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\UserSecrets\\83700224-2f4a-432d-8419-dd7c87336d2e\\secrets.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,7 +41,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 8,
           "Children": [
             {
               "$type": "Bookmark",
@@ -50,72 +61,115 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "AuthResponseDto.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
-              "RelativeToolTip": "CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T09:39:07.322Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "LoginDto.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\LoginDto.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\DTOs\\LoginDto.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\LoginDto.cs",
-              "RelativeToolTip": "CommunityJobs.API\\DTOs\\LoginDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA8AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T09:33:38.83Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "RegisterDto.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\RegisterDto.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\DTOs\\RegisterDto.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\RegisterDto.cs",
-              "RelativeToolTip": "CommunityJobs.API\\DTOs\\RegisterDto.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBwAAABDAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-22T09:18:35.869Z",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\appsettings.json",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\appsettings.json",
+              "RelativeToolTip": "CommunityJobs.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-26T13:50:10.555Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "DbInitializer.cs",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Data\\DbInitializer.cs",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\Data\\DbInitializer.cs",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Data\\DbInitializer.cs",
-              "RelativeToolTip": "CommunityJobs.API\\Data\\DbInitializer.cs",
-              "ViewState": "AgIAACQAAAAAAAAAAAAcwC8AAABFAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Program.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\Program.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Program.cs",
+              "RelativeToolTip": "CommunityJobs.API\\Program.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAEEAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-14T12:02:33.996Z",
+              "WhenOpened": "2026-12-26T13:37:12.008Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "CommunityJobs.API",
-              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\CommunityJobs.API.csproj",
-              "RelativeDocumentMoniker": "CommunityJobs.API\\CommunityJobs.API.csproj",
-              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\CommunityJobs.API.csproj",
-              "RelativeToolTip": "CommunityJobs.API\\CommunityJobs.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-14T11:05:07.369Z",
-              "OwnerCaption": "CommunityJobs.API"
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
+              "RelativeToolTip": "CommunityJobs.API\\DTOs\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T13:05:15.532Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Services\\TokenService.cs",
+              "RelativeToolTip": "CommunityJobs.API\\Services\\TokenService.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCcAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T12:57:47.686Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "CommunityJobs.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAiwGAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T12:55:40.552Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "CommunityJobs.API\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-26T12:57:22.164Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "secrets.json",
+              "DocumentMoniker": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\UserSecrets\\83700224-2f4a-432d-8419-dd7c87336d2e\\secrets.json",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\83700224-2f4a-432d-8419-dd7c87336d2e\\secrets.json",
+              "ToolTip": "C:\\Users\\Administrator\\AppData\\Roaming\\Microsoft\\UserSecrets\\83700224-2f4a-432d-8419-dd7c87336d2e\\secrets.json",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Roaming\\Microsoft\\UserSecrets\\83700224-2f4a-432d-8419-dd7c87336d2e\\secrets.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-26T12:54:57.076Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "CommunityJobs.API\\DTOs\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Administrator\\source\\repos\\CommunityJobs\\CommunityJobs.API\\CommunityJobs.API\\DTOs\\RegisterDto.cs",
+              "RelativeToolTip": "CommunityJobs.API\\DTOs\\RegisterDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T09:18:35.869Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
